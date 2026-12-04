@@ -770,7 +770,7 @@ hash = "b54d6b16720647fa248a480897a51b0c307d9c9d47a75f36960d4ce4900a55d1"
 
 [[files]]
 file = "config/fancymenu/assets/icon16x16.png"
-hash = "b584fc4f6446b9da6baef1f441c147ef160741b3b87a32ca6db846b64b69660b"
+hash = "80dd581b3216ba3030ce2e7c7f3abe1a328d961d25e437e0eefe6044286e62ff"
 
 [[files]]
 file = "config/fancymenu/assets/icon32x32.icns"
@@ -778,7 +778,7 @@ hash = "37d1d82d8b8f925445158fea82120793404b0b11cd048bd59015aa6faa5e2578"
 
 [[files]]
 file = "config/fancymenu/assets/icon32x32.png"
-hash = "29e2be7ee924a1ebc741aeacc7e4854aedb5663efa14dad00d3adf2f73cd67ed"
+hash = "0e6b8c9e06a4d88374153dcffe37ee228d39685822f90fcb732e4c0636fb2cc1"
 
 [[files]]
 file = "config/fancymenu/assets/m.png"
@@ -2006,7 +2006,7 @@ hash = "a16132660979f49f9c4c66ed8d5072bf8c34123c8c6b0eb8a957b995ac39ad3c"
 
 [[files]]
 file = "icon.png"
-hash = "1c481efc3d0a2bd0b89854ee6ed3a530f918f2371d2c38d0f8e753b106e44616"
+hash = "3ecedc82adb7064232ee4af13b3eadd696b138a50a93f63d9fb5de8f306750bb"
 
 [[files]]
 file = "mods/Aoc_Core_1.21_v2.jar"
