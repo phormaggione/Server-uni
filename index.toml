@@ -1,16 +1,12 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/CSC/CSC_Warn.log"
-hash = "e525b606280c9ca4342ba3594489790758606fb754488984c8d1d28acc6704f7"
+file = ".packetwizignore"
+hash = "dbc128ea017b79cd3bbac56910b7493fa287333425ffc54e32b0ba047729c1c5"
 
 [[files]]
 file = "config/CSC/Data/variables.data"
 hash = "b43bcd3e6c233a222c994c5b931a8c11b47270048176fe6d186778789502b70a"
-
-[[files]]
-file = "config/CSC/Log/CSC_Record.log"
-hash = "8fea05f48cf1c48c8bdf53a8ad6938346c77e865ca397c81e5f7f3d9f69bdec4"
 
 [[files]]
 file = "config/CSC/backup/quickqwek/2026_04_22_15_44test1.nbt"
@@ -23,14 +19,6 @@ hash = "b7facbff93a4cc2a37d30555e061d6727c48165fac1c6fa9d3d65d9147b4aef3"
 [[files]]
 file = "config/CSC/config.toml"
 hash = "e162337035ec1f61c3db40e58cc457f85ccdc00aee21ad573b48a0e739e5f604"
-
-[[files]]
-file = "config/CSC/config_old_2026_11_19_15_45_16.toml"
-hash = "f24b06786433ae26c494d798e8db4edde313aebed683e8945a6d361ac54ecd2a"
-
-[[files]]
-file = "config/CSC/config_old_2026_11_27_20_08_00.toml"
-hash = "9f3b23ed6a6ae46dca78262a81cf4cf76e6dc08b1f38d566ff90cd7cb8e5c196"
 
 [[files]]
 file = "config/CSC/online/rule_2025_10_01_16_01_43.json"
@@ -77,26 +65,6 @@ file = "config/aero_cam_sync-client.toml"
 hash = "c4ec40b1c75a69d877c5ddea4495337a602f0194e50fdb0fbb3910f161c5a181"
 
 [[files]]
-file = "config/aeroclaims-server-1.toml.bak"
-hash = "1c1a47468e7dbfbe36b7c00d976df5dfdc452fb7c3af985a4d7d6bc406341e95"
-
-[[files]]
-file = "config/aeroclaims-server-2.toml.bak"
-hash = "0317f352deb23d78a19c04c9da195bad2ec1a6a7236cb9b908b19f8c935bde50"
-
-[[files]]
-file = "config/aeroclaims-server-3.toml.bak"
-hash = "bfce11ee2dcb6f8fceed69d08d8e71965088f8c87151956f694ef7129d20e558"
-
-[[files]]
-file = "config/aeroclaims-server-4.toml.bak"
-hash = "4b4955b7c34a9bcc7330dc6e1035f6cb8256866186342475f7ff708f1177e9af"
-
-[[files]]
-file = "config/aeroclaims-server-5.toml.bak"
-hash = "bc2b39a13702d27e82a8202457a05dec4224cb5bed072789eb0562ed9f579405"
-
-[[files]]
 file = "config/aeroclaims-server.toml"
 hash = "e822c2f763682f11cb21cc4002acdff1f68d687c4a8058ce28d529356e4d7873"
 
@@ -113,28 +81,8 @@ file = "config/aeronautics_utility_objects-server.toml"
 hash = "edea082f1cc16fd1ceff50c9a7166ae98e8e1239346a47b157d5055355542af7"
 
 [[files]]
-file = "config/aeroworks-client-1.toml.bak"
-hash = "1370b00f69f87d8e2f90e844b558a2b480a8d3452add0f6a7a1651464d7e7e4b"
-
-[[files]]
-file = "config/aeroworks-client-2.toml.bak"
-hash = "1513f67b348b4c9b6115b6075de31f30e0d518cbcec266f1f9aabf2d6c0793ee"
-
-[[files]]
 file = "config/aeroworks-client.toml"
 hash = "628087ba57e5d8428a316f39a43d521fdae4b676a37aed81eedca9a91239db4a"
-
-[[files]]
-file = "config/aeroworks-common-1.toml.bak"
-hash = "acfcfda5c1ee5172e2e60c7bfea42b21fdcaf796ddd44c5acaefc66a1396c1f2"
-
-[[files]]
-file = "config/aeroworks-common-2.toml.bak"
-hash = "6a0cbee5bbcbdc594f9dd64aa2f4724ce5c55fcda5dcd9b6393bb9baa68fefe9"
-
-[[files]]
-file = "config/aeroworks-common-3.toml.bak"
-hash = "ad1fc1a59df6a44e47bab497f36d3992b458753e15ad50f424e9288e79e082a5"
 
 [[files]]
 file = "config/aeroworks-common.toml"
@@ -145,48 +93,8 @@ file = "config/alltheleaks.json"
 hash = "2437057bda7e53d91e7a8c400da308a8d848fbdcc80ed845a9c8dbdabd071482"
 
 [[files]]
-file = "config/amendments-client-1.toml.bak"
-hash = "9b3f246f479c2419a427c8add493912fc7cb936b010b982bc55140075720251a"
-
-[[files]]
-file = "config/amendments-client-2.toml.bak"
-hash = "9dd5b69feccc88c4647cf7f7913bddb48706f33562de318ff0b1d96e253cfd31"
-
-[[files]]
-file = "config/amendments-client-3.toml.bak"
-hash = "302c5437494ab46f9ffc142c00bb9e2a8d0e75da73cd1143beab8376dba7fa4a"
-
-[[files]]
-file = "config/amendments-client-4.toml.bak"
-hash = "9f6fe27cdd40f9ace2fa7bbdf9f7013ed98adffb4d35a9eb7b1b82f40459a94b"
-
-[[files]]
-file = "config/amendments-client-5.toml.bak"
-hash = "0eecf0ccf87c25f764aede7ef54cb43fdba9638e4cf24496423494a488eeaafc"
-
-[[files]]
 file = "config/amendments-client.toml"
 hash = "968b6a0843bf00506c04868b95514042401347dfc50c0065bb7f67d79a712885"
-
-[[files]]
-file = "config/amendments-common-1.toml.bak"
-hash = "0abfb72bfbb731909ef127065570e9623b79818209937bd3a49813a4291f0868"
-
-[[files]]
-file = "config/amendments-common-2.toml.bak"
-hash = "dff233d12d5b928cfbb6a3a0d1afe1b4cffd61f89356bc3e04a0052fbd26b00c"
-
-[[files]]
-file = "config/amendments-common-3.toml.bak"
-hash = "4d34a3e25662cbe2a460952b91e70b620c7903b27efefb473095577f2dec7660"
-
-[[files]]
-file = "config/amendments-common-4.toml.bak"
-hash = "96f934900ad8912b9f1bee73a092841df853c2f7ff159baeec19f283cfea13d2"
-
-[[files]]
-file = "config/amendments-common-5.toml.bak"
-hash = "5ac26e5f8f6e5f3e1fd20cfccc7fb6a0ffaa8df7199bae7cb2f7a5810c80a9d5"
 
 [[files]]
 file = "config/amendments-common.toml"
@@ -237,10 +145,6 @@ file = "config/bcc-common.toml"
 hash = "f71d742a99a8f0ce3aa2d65defabd897621cd75c3ccd60ecf8bafe09e9a4eb9b"
 
 [[files]]
-file = "config/bhmenu-client-1.toml.bak"
-hash = "9bb5a47b58553b1b0caab3f63dd2c3b20b2c1d0c32123a6730e103ddf5b0e95b"
-
-[[files]]
 file = "config/bhmenu-client.toml"
 hash = "c8c8ce32a716ed1a6b3402abb90d46fd825f313a46af74e14a610939ab158863"
 
@@ -265,16 +169,8 @@ file = "config/biomeswevegone/world_generation.json5"
 hash = "f779c5f93e80634399b552dc5a8d3c111f415d349e40c5f5427b681a1b1b6742"
 
 [[files]]
-file = "config/bits_n_bobs-common-1.toml.bak"
-hash = "83492cb723f368b41ed4b2b62a99ab20bec581149e2853d6a41750cc6b3a39b9"
-
-[[files]]
 file = "config/bits_n_bobs-common.toml"
 hash = "ae60c5afa7e2ccf2812ccd4ce120a8ce7fdd7482b55dcefed58b7855fc18cc83"
-
-[[files]]
-file = "config/bits_n_bobs-server-1.toml.bak"
-hash = "fc6b87d500994353673065c6fde9f6dabb0e6b1c61a9db86e2a69d90a57ffb7e"
 
 [[files]]
 file = "config/bits_n_bobs-server.toml"
@@ -285,20 +181,8 @@ file = "config/bits_n_tracks-client.toml"
 hash = "4ad6d23dcec7d385716497096bc65b9b15e382a389bd4264c6fcf52f30e708d0"
 
 [[files]]
-file = "config/bits_n_tracks-server-1.toml.bak"
-hash = "5c241165cf5f7d57ccd9c74adbce4ed5e9d453030321e94056ee019b5cd5ec6c"
-
-[[files]]
-file = "config/bits_n_tracks-server-2.toml.bak"
-hash = "d3f94073f39b5840ec1e1c742dabfa6b878c8f18f3fb272cf0f9f865c2963fd8"
-
-[[files]]
 file = "config/bits_n_tracks-server.toml"
 hash = "4a5d0e6cc6be6de02f632d174879d621dcca2e21fb1fd828c06face7424c3d3e"
-
-[[files]]
-file = "config/blueprint-client-1.toml.bak"
-hash = "43a943dd83562ffc84e88a01502bd7237d3827c5afe16c251e3a87755f411ecb"
 
 [[files]]
 file = "config/blueprint-client.toml"
@@ -333,24 +217,12 @@ file = "config/chunksending.json"
 hash = "e589c5988aa0f23e08400df47ef156a61eea1978f2161ba014da278c28a60ac7"
 
 [[files]]
-file = "config/climbable_ropes-client-1.toml.bak"
-hash = "35cd0bcbc4b906d318ab55dc8c7cef22c47289042adc21a5511914a0d6620288"
-
-[[files]]
 file = "config/climbable_ropes-client.toml"
 hash = "f9bfb0bbfc40e8bf7069010c6d1d5c9536b493377fb9ec3529338d7a0e35f5ab"
 
 [[files]]
 file = "config/climbable_ropes-server.toml"
 hash = "54c68b969f18965c7fd3c57aa147ef659a89187cedf73d48fb5bfb598ce81242"
-
-[[files]]
-file = "config/cmpackagecouriers-server-1.toml.bak"
-hash = "0b65dce32838c42e43ecbb2c1b0a0324be9d6d4d84637766419d2034973051b3"
-
-[[files]]
-file = "config/cmpackagecouriers-server-2.toml.bak"
-hash = "769a1a77a20221df09b5e7dec2e981e818ad1669acea67ceeb0d816fd84d223f"
 
 [[files]]
 file = "config/cmpackagecouriers-server.toml"
@@ -417,10 +289,6 @@ file = "config/crash_assistant/scripts/startup/example.jexl"
 hash = "a48664186b225a03ccc6ca4b937544eef8623fc159b8209ea93d7ec51dcf592a"
 
 [[files]]
-file = "config/create-client-1.toml.bak"
-hash = "e20f6769fd946b918f24cfd54a422a599faa43394ee9a33012e645102a366da3"
-
-[[files]]
 file = "config/create-client.toml"
 hash = "1294948463b268551548b987c80e1b1fe63f5974ce1dd7de2a8954fa59d1d7c3"
 
@@ -429,32 +297,12 @@ file = "config/create-common.toml"
 hash = "2e77b1d93b40ce3f381ad7eb2a9e6d7148de917518be5c2616939a4369c4b140"
 
 [[files]]
-file = "config/create-server-1.toml.bak"
-hash = "36216a05f3ed63106ba587c8c24ed6315385829e7f3dae695dcf545aba41a270"
-
-[[files]]
-file = "config/create-server-2.toml.bak"
-hash = "d063982581108b8c7ed6c670c4f4a302abe39be7bfeb565de96b8d9d880426cd"
-
-[[files]]
-file = "config/create-server-3.toml.bak"
-hash = "d87d179512584a76999032263c4403b86c8f0d08b129e2b15a09082c3b286211"
-
-[[files]]
 file = "config/create-server.toml"
 hash = "95425493bda11325a67f0ab087327d6bc849242d909f7f6fcf058e1bd9952df2"
 
 [[files]]
-file = "config/create-stuff-additions-1.toml.bak"
-hash = "7f82a5ae0f44dbed39558b5b93557a162e096c3a82a85e03e8f4b9aab15dc502"
-
-[[files]]
 file = "config/create-stuff-additions.toml"
 hash = "4c08a7618fd97db72401e6d8c99c4f0568117ed40c63fff9d2119f0122367b6b"
-
-[[files]]
-file = "config/create_aeronautics_throwable_rope_connector-common-1.toml.bak"
-hash = "1bc0378dfeae3168554d69d6d89886bb72e812e0f93fb9984af90b02f99df150"
 
 [[files]]
 file = "config/create_aeronautics_throwable_rope_connector-common.toml"
@@ -465,16 +313,8 @@ file = "config/create_aeronautics_toolgun-container.toml"
 hash = "75ae9a8575a63f4f97f64a54516e22c0f1ac50459bda50581d7bbdca4e22ac1b"
 
 [[files]]
-file = "config/create_aeronautics_toolgun-server-1.toml.bak"
-hash = "bed0d82c443ba94d2281e9080cf19e259114a9d106de777a479f6bb0f6a1a50f"
-
-[[files]]
 file = "config/create_aeronautics_toolgun-server.toml"
 hash = "f786af5180aed5c9f0924a8c158e2d05621e1612915c9254abf6fd442d08d583"
-
-[[files]]
-file = "config/create_aquatic_ambitions-server-1.toml.bak"
-hash = "501d4be5fa528302ab173dd86708e570935285505f44ef1fd0694b8cd60eee58"
 
 [[files]]
 file = "config/create_aquatic_ambitions-server.toml"
@@ -493,36 +333,16 @@ file = "config/create_central_kitchen-client.toml"
 hash = "0a1393aff89a803f574fcdb72a6c39c7fcdc95fae4e9ccf3d53cbd155c405c9d"
 
 [[files]]
-file = "config/create_central_kitchen-common-1.toml.bak"
-hash = "49c41db65be12584f781b20498e11f03126a8c21e2cb608e5a1501e45f088eee"
-
-[[files]]
 file = "config/create_central_kitchen-common.toml"
 hash = "e211c5226a565d1affc5d6c2f752cc5856369a6118ca2fef3a2b61f3fa36a5a8"
-
-[[files]]
-file = "config/create_chocolate_fountain-server-1.toml.bak"
-hash = "7ccab727b0cd740ddf858d0e6969f5096473dc299c5b818fc2595de05cfb8d59"
 
 [[files]]
 file = "config/create_chocolate_fountain-server.toml"
 hash = "924861901696718180fb39836a7e072c71ab26709371354355c42230b40711ac"
 
 [[files]]
-file = "config/create_connected-common-1.toml.bak"
-hash = "444f3af7dfe0a60933195afad8263b021f213788de537009f19c73ff6294008c"
-
-[[files]]
 file = "config/create_connected-common.toml"
 hash = "5baa34d454c640fb2d541b3ceb882885093249d6ef05a399c2bf25c3e81f0bfb"
-
-[[files]]
-file = "config/create_connected-server-1.toml.bak"
-hash = "b53f53f8c1bb98d6d42fb89672847cc856bc5367e1814ef66ca39b0e253bfdd0"
-
-[[files]]
-file = "config/create_connected-server-2.toml.bak"
-hash = "15f2516ecb8b7a0d70c2c7381456fa5fbc0f73d2816484cd5f42d8ce563b7a98"
 
 [[files]]
 file = "config/create_connected-server.toml"
@@ -541,68 +361,20 @@ file = "config/create_deep_dark-common.toml"
 hash = "2f004290be6150ae3d5dfcb9674ebb2c407a4ca69e4e546f0e86dff9e2c2da16"
 
 [[files]]
-file = "config/create_dragons_plus-client-1.toml.bak"
-hash = "701c9a455c15a969450d990335c1748d3e49bf32a77215661443e9ae9494741e"
-
-[[files]]
 file = "config/create_dragons_plus-client.toml"
 hash = "cf30f0e99ef65fe80e80481bf9aaafefdbbf97adb84c0c3611ac2d9ca3cf8a28"
-
-[[files]]
-file = "config/create_dragons_plus-common-1.toml.bak"
-hash = "17cc755cc6d6116bb0444a77cc6fe051eae50346be9ba39409c25e85f19d7c3a"
-
-[[files]]
-file = "config/create_dragons_plus-common-2.toml.bak"
-hash = "a8922820cd44bd06733e0cf2693f15397b7bab77a6b3b2640dae4536af8e3a0d"
-
-[[files]]
-file = "config/create_dragons_plus-common-3.toml.bak"
-hash = "5b1b6397fdc6e5e8f26527b78c9386a34b143e180efca6d086387778b79fbb65"
-
-[[files]]
-file = "config/create_dragons_plus-common-4.toml.bak"
-hash = "30e3240cc01cc2dbe7bce47e603a5ca56b0cf8b0f30819bedf1b098a92ed7a39"
-
-[[files]]
-file = "config/create_dragons_plus-common-5.toml.bak"
-hash = "1f505313b100b543b95513df63ca0ac48b77589904e8bd8330fd92ac24fd3d55"
 
 [[files]]
 file = "config/create_dragons_plus-common.toml"
 hash = "f07c7bc7b3b13f9e05c6dd2e82567672258962b092a2d80be9c4bc2e71c75536"
 
 [[files]]
-file = "config/create_dragons_plus-server-1.toml.bak"
-hash = "47e050101c966794084bac8f993110729973a054a9bae0efa8edb76c426f1007"
-
-[[files]]
-file = "config/create_dragons_plus-server-2.toml.bak"
-hash = "06c232854b6d18ea18bd9bbbed7a0317c0113aad12734066a46a1d9d28278520"
-
-[[files]]
-file = "config/create_dragons_plus-server-3.toml.bak"
-hash = "ddcd81df9014c17da0a55fe044728448fb52aa9f5c499e74ae9df75e63f40b94"
-
-[[files]]
 file = "config/create_dragons_plus-server.toml"
 hash = "5cb394da4ab837f0efa4378a70c7a4fcd639992ac4a705f9c7976b73638309a2"
 
 [[files]]
-file = "config/create_dragons_plus-simulated-extension-common-1.toml.bak"
-hash = "5517ebbdfed7db87afa77909bd289bd72e248f48cecc835438c0d0aa3db6f098"
-
-[[files]]
 file = "config/create_dragons_plus-simulated-extension-common.toml"
 hash = "09545cf2404cec0fed061c48874676d3708d1f877fe55c1ff813af8cd8b8798c"
-
-[[files]]
-file = "config/create_dragons_plus-simulated-extension-server-1.toml.bak"
-hash = "33a0d8eb514c1006320d7df1b67e06eee88e9a228041c15716cff397f540f87a"
-
-[[files]]
-file = "config/create_dragons_plus-simulated-extension-server-2.toml.bak"
-hash = "2abf35bbc1f4a4e8dbcb9903b43c161630fb0bf7b242dd42799ebb3fed8b88e1"
 
 [[files]]
 file = "config/create_dragons_plus-simulated-extension-server.toml"
@@ -617,40 +389,12 @@ file = "config/create_enchantment_industry-common.toml"
 hash = "ba7ae48de21489764763fbcfa70a0751114cec08af0d0dfebee03af1f5892ca1"
 
 [[files]]
-file = "config/create_enchantment_industry-server-1.toml.bak"
-hash = "c85bffe7f8855664136565822ead8250e5d23ff721c0b6c293da8ee1cf807e05"
-
-[[files]]
-file = "config/create_enchantment_industry-server-2.toml.bak"
-hash = "1a367b26e20683a1f32e10fcd0e042c1556b30f0e9dba1e2f9a452d01a78fd69"
-
-[[files]]
-file = "config/create_enchantment_industry-server-3.toml.bak"
-hash = "5212d17304f1199cb35724674fde14804360b1d8998c8974eecce4bf2a1d0005"
-
-[[files]]
-file = "config/create_enchantment_industry-server-4.toml.bak"
-hash = "21147404aa10e8bab2fb854fc9ec16925812c0d30c9e4ad8ec1f4f9b540a5722"
-
-[[files]]
-file = "config/create_enchantment_industry-server-5.toml.bak"
-hash = "67de90c18f9c27987190e91572e4a1ba55560bfbf16ef654e5a52de90ceac170"
-
-[[files]]
 file = "config/create_enchantment_industry-server.toml"
 hash = "2b12d41f28fa9277e37b35a6f0defb2d5e7d8801db536d89a30e4b0521b98af5"
 
 [[files]]
 file = "config/create_fantasizing-client.toml"
 hash = "4a4b7ff61fe6e860e9ded1de44fedaf3f17cfec521e801f2eb2c8a172e1ea5f9"
-
-[[files]]
-file = "config/create_fantasizing-server-1.toml.bak"
-hash = "fbd1f3183cda2a22404c09d466e311d56da43b9065d1f285e9f88aa24cf4f597"
-
-[[files]]
-file = "config/create_fantasizing-server-2.toml.bak"
-hash = "9ad639c16082026c7db68d9241b25c1b2c1e3e9f5572ad80354dfc9ca855b459"
 
 [[files]]
 file = "config/create_fantasizing-server.toml"
@@ -661,72 +405,32 @@ file = "config/create_fantasizing-startup.toml"
 hash = "4a5667cc22927f2cc54890ccd01ddf0c4f3f4404783891f9700227c048bc050e"
 
 [[files]]
-file = "config/create_high_seas-client-1.toml.bak"
-hash = "bed814b3afd21f372f4e16881c35141609b4f6fad0241b65087f87d4ab312cbd"
-
-[[files]]
 file = "config/create_high_seas-client.toml"
 hash = "f5610e7f6d8a3b17092789538bbdf8497a1e4e2085cbad1d91c7d9e75a51dbcc"
-
-[[files]]
-file = "config/create_high_seas-server-1.toml.bak"
-hash = "7d64b2998042abab0dc1864b10e16198f4435c7a5ed8362f86872642b6d2e895"
 
 [[files]]
 file = "config/create_high_seas-server.toml"
 hash = "2d7955143df7a0e6eb19aef4aae614a77e5343205c5c28c780de16bc89881721"
 
 [[files]]
-file = "config/create_hypertube-client-1.toml.bak"
-hash = "25400eab973ba2d5cee6b6beaba0eecb75d597843124c2596ea7f4d0d2622749"
-
-[[files]]
 file = "config/create_hypertube-client.toml"
 hash = "da95fd4dae983ddfd8269c8b0e37525478fe57b1b3ea172d97c801b98a2ede6e"
-
-[[files]]
-file = "config/create_hypertube-server-1.toml.bak"
-hash = "ed9e26030aaa0f5cbb819118b618b185735df7c451be147c67a14d4c799bdbc1"
 
 [[files]]
 file = "config/create_hypertube-server.toml"
 hash = "edf87b24340f03676cdbec440ebd6eea20aa1442b3b13a79899e1f741fe7ed44"
 
 [[files]]
-file = "config/create_integrated_farming-server-1.toml.bak"
-hash = "d50ea9b17b72cb65ecfca1760a2431447d1da831a695e872c806ecc4199d2e26"
-
-[[files]]
-file = "config/create_integrated_farming-server-2.toml.bak"
-hash = "f358e8dcd4c50c7d42f256b5b28b25ba1f45416b49352360c88a0a9c8a2759b4"
-
-[[files]]
-file = "config/create_integrated_farming-server-3.toml.bak"
-hash = "1c2b4c850fa36e2cae25eff64593c23b70164b3fe99e4ca847bfb7fb5ab39ef2"
-
-[[files]]
 file = "config/create_integrated_farming-server.toml"
 hash = "dffb87d7a4ab31553581fb2c84fd602ee77f407804dc05adb0963fb02a790a4a"
-
-[[files]]
-file = "config/create_kart-client-1.toml.bak"
-hash = "a48de4d995187ff91d912b7dad728a3712691935d5ed4cf00ba65b6db3b78178"
 
 [[files]]
 file = "config/create_kart-client.toml"
 hash = "a35489a484a3a9e73a4e9917a7612b1ede48ff965420f97c6c23da26d7c56fb5"
 
 [[files]]
-file = "config/create_kart-server-1.toml.bak"
-hash = "ab07f881f6b49299d3a1c71335fe0a324cd8142f4c5ab4cec6c4abe0ec0aca83"
-
-[[files]]
 file = "config/create_kart-server.toml"
 hash = "066f40de36d835c9911562d2d334805e3004a291c2eb6a5c80a452514bd65ba7"
-
-[[files]]
-file = "config/create_mob_spawners-server-1.toml.bak"
-hash = "42e36cd77bb1a860bdba5a88c0560cbd223daecea57121e7fd788c27612365e9"
 
 [[files]]
 file = "config/create_mob_spawners-server.toml"
@@ -735,10 +439,6 @@ hash = "bd4729f99214936be4e97cb2e091d7ae060a3b3e9d4169356a35ecbcada92d3c"
 [[files]]
 file = "config/create_mobile_packages-client.toml"
 hash = "af2874456bbd66eda20feffdb241ab278e986d2cb0730c083a959faf67468372"
-
-[[files]]
-file = "config/create_mobile_packages-server-1.toml.bak"
-hash = "7eea1d780e91fb4963c296eebc0d3cad1cc1f2c8de54e67c438594b46aa3c200"
 
 [[files]]
 file = "config/create_mobile_packages-server.toml"
@@ -765,24 +465,12 @@ file = "config/create_optical-server.toml"
 hash = "add0889affced3038f1b972c1ed52da67d295b82922e4f2bdcd5f0857e334b0f"
 
 [[files]]
-file = "config/create_submarine-client-1.toml.bak"
-hash = "5c7af195d885107729dcf4dd68288d2ad35474353292bc95f8cdd232c44d7e37"
-
-[[files]]
 file = "config/create_submarine-client.toml"
 hash = "564ca1c1f55599da40d185d21b8f4f8a78e4a1ad1b8df17ff6f1b7a8a4ce4ed9"
 
 [[files]]
-file = "config/create_submarine-common-1.toml.bak"
-hash = "3b1088a5f02593eb86fcc8178adc98817998624b68c7071f7b6c458e171800ff"
-
-[[files]]
 file = "config/create_submarine-common.toml"
 hash = "f556b7ed137e1cc0e454363827a7a14f68cdaa68920347a388bc7f2c0c89b011"
-
-[[files]]
-file = "config/create_submarine-server-1.toml.bak"
-hash = "bdf8a9ba7bba16fee91c5c74410655c0362a2f560d9b522c7daee6b668d06a06"
 
 [[files]]
 file = "config/create_submarine-server.toml"
@@ -795,22 +483,6 @@ hash = "2a73155f22972e327ad5997c021dec7225dbe7e2edc3e82b49cc9120dcc7dff7"
 [[files]]
 file = "config/create_submarine_client_state.json"
 hash = "a066e64228fb23c64792498aef801f6a89cf21fe79d339bbc51d2f2b7b8ac24c"
-
-[[files]]
-file = "config/createaddition-common-1.toml.bak"
-hash = "b6d04b9e596136af29c206695106bd9f67d36e44697ca10ad73dc3c02e32ed83"
-
-[[files]]
-file = "config/createaddition-common-2.toml.bak"
-hash = "b11012058ae152f5767d78e888d5078f1340cbeff9927e3ce743fa3a78a76405"
-
-[[files]]
-file = "config/createaddition-common-3.toml.bak"
-hash = "119228762ce316772b3ae5bf5629ac64ff6346b26d1a823a3d4fa8a9cd43ca4b"
-
-[[files]]
-file = "config/createaddition-common-4.toml.bak"
-hash = "155d0315ca1eac84e636983dd845ac67bfd38f22a437213c8e26488de0338cf5"
 
 [[files]]
 file = "config/createaddition-common.toml"
@@ -833,32 +505,8 @@ file = "config/createcafe-server.toml"
 hash = "b1237ef6294302e71424fd99764f4b2fca53aca794c383881236f0081c23a699"
 
 [[files]]
-file = "config/createcasing-common-1.toml.bak"
-hash = "7d25fee4e22aeec8c715928de581bf9e38f7ba56d225651e5ea3b5aa1ca52ab2"
-
-[[files]]
-file = "config/createcasing-common-2.toml.bak"
-hash = "48cd9f54150111810c10ab817262ced545f2cda0b3ffd319866f04c9a8cee17d"
-
-[[files]]
-file = "config/createcasing-common-3.toml.bak"
-hash = "4744e6ff5614d94298d78e3fd7a56cda6ddd22e9b34874baad2b35a43850257f"
-
-[[files]]
-file = "config/createcasing-common-4.toml.bak"
-hash = "3a7f74a650971bffedaeb3796da8cc1674487a299c01e8aedd046eafe7e37150"
-
-[[files]]
-file = "config/createcasing-common-5.toml.bak"
-hash = "f070458c88c4d45e2b3b65d9812fadaead0beefe803201d59fd92c85eabe800a"
-
-[[files]]
 file = "config/createcasing-common.toml"
 hash = "6c77e1474f36504bf1efdd1dda0dc25b56f42cd88dd6eb334ddf77cf08b71c96"
-
-[[files]]
-file = "config/createdieselgenerators-client-1.toml.bak"
-hash = "2f1d8f05b215da49383ae8a04ffadcb12202830a6cb2fbada26caaed9ce35dec"
 
 [[files]]
 file = "config/createdieselgenerators-client.toml"
@@ -867,18 +515,6 @@ hash = "f3b30ea12492b036946aa4a001f3b3b1a65d611e0fd345e77b51a4eb55cd6114"
 [[files]]
 file = "config/createdieselgenerators-common.toml"
 hash = "9745e0b82765ee9ac86c4340a941e1f26c10b2da19296928d99169fc36dfea1a"
-
-[[files]]
-file = "config/createdieselgenerators-server-1.toml.bak"
-hash = "bb315fbf414e83dcb3b06dad434adbbd479c3cfc6b0dbe69112d2ebd65f386dd"
-
-[[files]]
-file = "config/createdieselgenerators-server-2.toml.bak"
-hash = "294346f2eba3d089b95496dfc98f4122214adc2a71406aa458b313756c382801"
-
-[[files]]
-file = "config/createdieselgenerators-server-3.toml.bak"
-hash = "8c0053eb2c0a232744deb169c57d40ab2cde7f732ee47990dd6670af10d775c8"
 
 [[files]]
 file = "config/createdieselgenerators-server.toml"
@@ -893,72 +529,20 @@ file = "config/createfastschematiccannon-common.toml"
 hash = "fd69585e6346929d53350f24c3b4be39d70b70153001c7505854bfb557360171"
 
 [[files]]
-file = "config/createfood-client-1.toml.bak"
-hash = "b19a77b7f4bb34eb664cd87c8899d38015e360b15a673c229c21b4cf18014784"
-
-[[files]]
-file = "config/createfood-client-2.toml.bak"
-hash = "f1e26d11243e06517de59521a7b0f55366c1be356adb709174192adaadaea85e"
-
-[[files]]
-file = "config/createfood-client-3.toml.bak"
-hash = "435642f592ce9f2cc69d0416f9a3848c0c1ec6560fe6e0b5528a64ee0dfa4436"
-
-[[files]]
-file = "config/createfood-client-4.toml.bak"
-hash = "7f2d42e14f200c73c205d2ebaea5365a450f8d904794ad3c0e9af935844a2c09"
-
-[[files]]
-file = "config/createfood-client-5.toml.bak"
-hash = "962a7a8147f161829e9e0ea738892cba36d7dd7b1d1b602ab589fba737fc09f5"
-
-[[files]]
 file = "config/createfood-client.toml"
 hash = "f1e26d11243e06517de59521a7b0f55366c1be356adb709174192adaadaea85e"
-
-[[files]]
-file = "config/createfood-common-1.toml.bak"
-hash = "5f87a8635b1622ba9c46a86abb579ac07b3d1c0326917d9cdef8fedd5ab9343a"
 
 [[files]]
 file = "config/createfood-common.toml"
 hash = "7971274a56bb63452572a3648643a7dd8f5b429de4f6fc11b2b95c4308652e12"
 
 [[files]]
-file = "config/createfood-server-1.toml.bak"
-hash = "ef97bf6599d5217f619774fb8a3df9b7b184792e53bbe568bdcd527f14bea791"
-
-[[files]]
-file = "config/createfood-server-2.toml.bak"
-hash = "67d62b019da38fd9d370606d0381c4a5d996aba55ffffff4c7912fb319fb63b4"
-
-[[files]]
-file = "config/createfood-server-3.toml.bak"
-hash = "f010611df9933089e8d1e5e9c0e80d05e8696b4362bdc056a2f275987e98c445"
-
-[[files]]
-file = "config/createfood-server-4.toml.bak"
-hash = "6b203122103925755dee07b2b67644bd2466253f29ac8c715a3e8a345b68d073"
-
-[[files]]
-file = "config/createfood-server-5.toml.bak"
-hash = "7d861993951d3585cc75034af36cc88d77a42b886ea9530e047f03883112921c"
-
-[[files]]
 file = "config/createfood-server.toml"
 hash = "67d62b019da38fd9d370606d0381c4a5d996aba55ffffff4c7912fb319fb63b4"
 
 [[files]]
-file = "config/creategarnished-client-1.toml.bak"
-hash = "1157a9bacd42bc04718dac53f163b612e0810d1ab3acb46d89541571a1748775"
-
-[[files]]
 file = "config/creategarnished-client.toml"
 hash = "6e53275e7594809aafb6a877e99bcece12a6662b54974a28128ebbd6598d4365"
-
-[[files]]
-file = "config/creategarnished-server-1.toml.bak"
-hash = "cb16dad7dd8e57f5595c25e6c7b55b023bbcc65b79d69a301ba838d71e6f4cec"
 
 [[files]]
 file = "config/creategarnished-server.toml"
@@ -985,48 +569,16 @@ file = "config/createoxidized-common.toml"
 hash = "4f207794ac218c394eb823bc250df204bb4a7e2f9cd3d2bab0229ca705e9d203"
 
 [[files]]
-file = "config/createpropulsion-client-1.toml.bak"
-hash = "eb98ec5da29a6db50bbd31463da10611f6d0c3031c1e519c62ac71529223c609"
-
-[[files]]
 file = "config/createpropulsion-client.toml"
 hash = "acc037e3263b522861bf28ee15adda98427d0e6918d12fa1021f04d3f756bc07"
-
-[[files]]
-file = "config/createpropulsion-common-1.toml.bak"
-hash = "062fdebbefd78a3a7bd6f1c3a9a25e8744ea875215d44f769f78691cad0cdb37"
 
 [[files]]
 file = "config/createpropulsion-common.toml"
 hash = "b85cbfd91096e24a3d6ce20e84bc345d9d4a6410ac0adc38971259b40b8baf8e"
 
 [[files]]
-file = "config/createrailwaysnavigator-client-1.toml.bak"
-hash = "dda781c8acfaa8ef48e13ccad498dede11d0528d0ba524b88041959e13505f1a"
-
-[[files]]
-file = "config/createrailwaysnavigator-client-2.toml.bak"
-hash = "3d427c421a954918192be874fb4c39b373c6c9ec7de24c2a534297e7875acb90"
-
-[[files]]
-file = "config/createrailwaysnavigator-client-3.toml.bak"
-hash = "5ac59abf9158b20074d8f1d338862d60c109cf2cc3bae2fea8af6e5c349e1d1c"
-
-[[files]]
 file = "config/createrailwaysnavigator-client.toml"
 hash = "88b0d282b6ad8fdbf2314dd6ba8821dc6396da0e80f49e2f43e958f810b138ec"
-
-[[files]]
-file = "config/createrailwaysnavigator-common-1.toml.bak"
-hash = "5ce26ec6230dc714e21f9c970505f76ace3571a231b32b5690c9acf4d1ebdb69"
-
-[[files]]
-file = "config/createrailwaysnavigator-common-2.toml.bak"
-hash = "e115e13beede97b7e0630964f3e3adbcdcc98971217ddde77a5cde0dfe67d226"
-
-[[files]]
-file = "config/createrailwaysnavigator-common-3.toml.bak"
-hash = "142f06bbbf4159a24968cd4687b232153e7be495b9b74e4fc436373204d0867d"
 
 [[files]]
 file = "config/createrailwaysnavigator-common.toml"
@@ -1041,32 +593,8 @@ file = "config/createsprings-common.toml"
 hash = "b38de76e08b125145a1a88bcf9373bcbb9fc6cbac66157a6b0fc06242af3e80b"
 
 [[files]]
-file = "config/createthrusters-client-1.toml.bak"
-hash = "cb2071d15c10363533d27c789d66c14a46090de731d81b3a30bed14b66b0f534"
-
-[[files]]
-file = "config/createthrusters-client-2.toml.bak"
-hash = "0490a3e870f1575d94d9518a1ff563cd71246340bda00d0cee75f1bc5e10a152"
-
-[[files]]
-file = "config/createthrusters-client-3.toml.bak"
-hash = "263c6e7e0512bfee2e3cee58b6e4bb2b5314bdf4b462c6fda84590678329938e"
-
-[[files]]
 file = "config/createthrusters-client.toml"
 hash = "0a7884d12b93e8e3bcde8e88779370160f9268ed0322eefbc6b40be676efe557"
-
-[[files]]
-file = "config/createthrusters-common-1.toml.bak"
-hash = "bd472461e1ec01d2c73ab5e9bcf0d42a30f3311c01c9cad4e8ccfdcd425afe3b"
-
-[[files]]
-file = "config/createthrusters-common-2.toml.bak"
-hash = "fffcd2f685434ce7df1382cd717e63c13a566b8e1fe80dfd274ccdeb79729328"
-
-[[files]]
-file = "config/createthrusters-common-3.toml.bak"
-hash = "b9e0aa5f16e2f5c2c207d9d612d6aba86bc9870cfde73504280ff9ad1513baba"
 
 [[files]]
 file = "config/createthrusters-common.toml"
@@ -1075,22 +603,6 @@ hash = "0e8613371a283abce3595b3d3a1dbcb55f9cdca601aa21d387663780182b2640"
 [[files]]
 file = "config/createthrusters-fuels.json"
 hash = "6a84bfb04fa567168dcdd844ae0868d13c479f222395a0df65d57ab0f27a008d"
-
-[[files]]
-file = "config/createthrusters-server-1.toml.bak"
-hash = "6ce91817ffc524066f59a6a8a51f8d644f0eafa5c6a02265f5997d2ebc10c1a5"
-
-[[files]]
-file = "config/createthrusters-server-2.toml.bak"
-hash = "1865483bf2c55dbfb6c833ed1af7decef31d6796475f09b830562bb871921a31"
-
-[[files]]
-file = "config/createthrusters-server-3.toml.bak"
-hash = "633d0d83bc7236970ae6075ba7b222e2eca89d51d5ec3e07da021338c5c50e78"
-
-[[files]]
-file = "config/createthrusters-server-4.toml.bak"
-hash = "fd14466698f6e4954aa70d8393c698b0caf996be5f6e62ad3e6e9c0a3d6fa46d"
 
 [[files]]
 file = "config/createthrusters-server.toml"
@@ -1141,10 +653,6 @@ file = "config/despawntweaks-common.toml"
 hash = "e031348aeb851c4f83c8601e7db0643974930d2b9c9b9850f270c79ffc46fe8c"
 
 [[files]]
-file = "config/dndecor-server-1.toml.bak"
-hash = "faccba5a94a73907ea094de5145e20fc19219fa761d67aa1688287f40ab2e0c1"
-
-[[files]]
 file = "config/dndecor-server.toml"
 hash = "daaeeb6fa5aaaaf013bb024e9d18604c3d7b4677985e637963d68b50d43fd80a"
 
@@ -1153,24 +661,12 @@ file = "config/dndesires-client.toml"
 hash = "4e031d691b0ba66366b0cdecc34925f540feec7f3b4617c572f0a0dee63e172f"
 
 [[files]]
-file = "config/dndesires-server-1.toml.bak"
-hash = "53b464df236d81d169b573a16baf64dfb4954643cabd4c557f60f3b8cac3d7f2"
-
-[[files]]
 file = "config/dndesires-server.toml"
 hash = "38b0541a718929568aa97eb530055088557888bc4b87d84bf6aee23020dbf610"
 
 [[files]]
 file = "config/does_it_tick-common.toml"
 hash = "4fd438bdf291a6b8b9067c3a17f6c0e580ddc99feb8b9eec5f532fed3ece6d71"
-
-[[files]]
-file = "config/dragonlib-common-1.toml.bak"
-hash = "c4fc8f6bae047a4fd4a51aafc08bc6b7a89c4acf0581109e4e2b9bd3503fec86"
-
-[[files]]
-file = "config/dragonlib-common-2.toml.bak"
-hash = "6f2cca6bfa2e2d510305dca525ef8f52882b62bde2c91a2665fa503b88a8bfcd"
 
 [[files]]
 file = "config/dragonlib-common.toml"
@@ -1221,16 +717,8 @@ file = "config/easymagic-server.toml"
 hash = "b2860a71cdc35a6f3cee847622a7085c35d3691f26ca7b4c84098e14bc4369dc"
 
 [[files]]
-file = "config/electroenergetics-client-1.toml.bak"
-hash = "e45f55b672eeaccad356ccd02c75853e4cf899eb238444575f5305bcfc6f0f14"
-
-[[files]]
 file = "config/electroenergetics-client.toml"
 hash = "03eec7a5e793e069a8b0af3bc1cd5889fcd3d3e8a923684bc7e8463eac15e5b6"
-
-[[files]]
-file = "config/electroenergetics-server-1.toml.bak"
-hash = "ff8187498824d7ce37ea7b464701658bef2d11c8323158f89edb2fa3a40a2401"
 
 [[files]]
 file = "config/electroenergetics-server.toml"
@@ -1417,16 +905,8 @@ file = "config/fancymenu/user_variables.db"
 hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
 
 [[files]]
-file = "config/farmersdelight-client-1.toml.bak"
-hash = "0aef81f57e2afd3906cf175407fa0725c3186eae76f0708a87454eaa57c9d72c"
-
-[[files]]
 file = "config/farmersdelight-client.toml"
 hash = "a8cdc0376674d522d92d977cac5800d00c6f70ea62ea83dea59595fb232b8e3e"
-
-[[files]]
-file = "config/farmersdelight-common-1.toml.bak"
-hash = "c834c382b3f43f6cc98e1bdcd9d96ed8a83984653215c4e4c45a44098a4a738e"
 
 [[files]]
 file = "config/farmersdelight-common.toml"
@@ -1443,22 +923,6 @@ hash = "3afc5c144a61ae1eb0ee366de28626b254894c22aa3fdb0b2aa9b609f3c22b6b"
 [[files]]
 file = "config/fluidlogistics-server.toml"
 hash = "30bd4a261bb817c42ba641ab5c2692ffd918222189ae6d684a80952d5ef2a267"
-
-[[files]]
-file = "config/flywheel-client-1.toml.bak"
-hash = "d99eeb78d4fdf718210ae107c4485628c224720def17b3899c31a967e8bcb1fe"
-
-[[files]]
-file = "config/flywheel-client-2.toml.bak"
-hash = "9b9525f6baadc8312819ae21ad8688b20fb887e0e2bec4bceece4cbb296196b8"
-
-[[files]]
-file = "config/flywheel-client-3.toml.bak"
-hash = "d99eeb78d4fdf718210ae107c4485628c224720def17b3899c31a967e8bcb1fe"
-
-[[files]]
-file = "config/flywheel-client-4.toml.bak"
-hash = "4f60afafe27bd7e7098605e5468e89a651b89ffeda1698a06f81bd7161cef767"
 
 [[files]]
 file = "config/flywheel-client.toml"
@@ -1989,14 +1453,6 @@ file = "config/mechanical_botany-client.toml"
 hash = "8e92f0f3e5a4e97fdf36f965ca6a11624b2559b172a3c45ebb4069ad58000780"
 
 [[files]]
-file = "config/mechanical_botany-server-1.toml.bak"
-hash = "90123d11484b7da0c8d493280e71b62c039185c5f871612192b910534fc1dd19"
-
-[[files]]
-file = "config/mechanical_botany-server-2.toml.bak"
-hash = "0da54c26358fcf35adbb81ab43beeefb82cb39512885415edae0c7eab7818c48"
-
-[[files]]
 file = "config/mechanical_botany-server.toml"
 hash = "da637031b86fae6f6c484b17e09e73f67f45ba12f26a68efa62d78d838d8a102"
 
@@ -2013,36 +1469,8 @@ file = "config/modernfix-mixins.properties"
 hash = "7334ef900fa2206d42b1ef6082fd0be44670eedb7756cf4cc610a278360138a4"
 
 [[files]]
-file = "config/moonlight-client-1.toml.bak"
-hash = "82b1d8cb09f7dc3d5357070b53ce627825c06ceb99000f1d388b3d27e5875f0f"
-
-[[files]]
-file = "config/moonlight-client-2.toml.bak"
-hash = "6aab740ec10dd1f55b64e9518f5882a26d12d0aa3ffaa604a26e3a7dcffbfa03"
-
-[[files]]
-file = "config/moonlight-client-3.toml.bak"
-hash = "9c26623ca8a12f719a675041dacfe34d6f36605c5f2f2a5de6a37e5be669ead2"
-
-[[files]]
-file = "config/moonlight-client-4.toml.bak"
-hash = "019862421c02c0362e2bb02766f08d37571a6d21d25dff883e3916800394c8b2"
-
-[[files]]
-file = "config/moonlight-client-5.toml.bak"
-hash = "6504dc07b5028b68d3e7a2680b0c188f12b794fc6eee8053d572e9640dd13472"
-
-[[files]]
 file = "config/moonlight-client.toml"
 hash = "085d603a731c71b5cec82b779cb8391e52dadfb427895cd2c2be8e0edd181510"
-
-[[files]]
-file = "config/moonlight-common-1.toml.bak"
-hash = "41db18994508f305093eb8a1d6ebd18c7d1b6560068318cbd7e60465d3b4f631"
-
-[[files]]
-file = "config/moonlight-common-2.toml.bak"
-hash = "6ae9ec9348bd85d9d67c401536fc13dd0ae72760438ec915a0c18c0627dcae07"
 
 [[files]]
 file = "config/moonlight-common.toml"
@@ -2059,10 +1487,6 @@ hash = "f97fc5ae7dd7d312e86ecddf2e4491fee3e3a16b7a26cbb3aa078fdd3255c4df"
 [[files]]
 file = "config/neoforge-client.toml"
 hash = "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0"
-
-[[files]]
-file = "config/neoforge-common-1.toml.bak"
-hash = "fe878a2717a145cd890621eac5b3be1e1fd656f7ff9abc6e8d53f670d37474c4"
 
 [[files]]
 file = "config/neoforge-common.toml"
@@ -2091,26 +1515,6 @@ hash = "804a6ac8ecdd21bf40d1b91ad050891f284a580cddc703c2553f3e28824c2a68"
 [[files]]
 file = "config/offroad-server.toml"
 hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
-
-[[files]]
-file = "config/openpartiesandclaims-server-1.toml.bak"
-hash = "fab13847ea71c596e329391bccb48f31695cf589e78b6d77a6410d1b5bbf1d9e"
-
-[[files]]
-file = "config/openpartiesandclaims-server-2.toml.bak"
-hash = "fd921111beb9f9180689a70acab31e61581ff9418886f39c0aad08fdcef08ce6"
-
-[[files]]
-file = "config/openpartiesandclaims-server-3.toml.bak"
-hash = "cba4ed82e8e965c788aec0fe9c76a18b883fb099ff75cd4c1a54afb015513c0f"
-
-[[files]]
-file = "config/openpartiesandclaims-server-4.toml.bak"
-hash = "db71618b7e8a8be63929de3f8e194a6a74784ebde980c57f9fb71c4978991956"
-
-[[files]]
-file = "config/openpartiesandclaims-server-5.toml.bak"
-hash = "32356ab2d758c1b1e86d5c8a8976aba673358af7eaa07872cb3c1427a50247ff"
 
 [[files]]
 file = "config/openpartiesandclaims-server.toml"
@@ -2189,10 +1593,6 @@ file = "config/personality-common.toml"
 hash = "2b9990f2bd94e2ec77ce46be941fc650c79a54213bcca596a6ebcf3f55f2c6dc"
 
 [[files]]
-file = "config/petrochem-common-1.toml.bak"
-hash = "0eb8ef7f63ddd0a7868f6e927c9cc6d4527048962b7908a92b690777ed350ece"
-
-[[files]]
 file = "config/petrochem-common.toml"
 hash = "c7bfc1a33b18011b5c28b9cc83a82fdd46277a95d29a629e1766670f1795f8a3"
 
@@ -2207,14 +1607,6 @@ hash = "079be54b7b6059b2864b3ed140dc1e20219589f6afba32dc4ff203c981ea6a4e"
 [[files]]
 file = "config/pickupnotifier/pickupnotifier-server.toml"
 hash = "f307605d2e9622fcb9290a02a28c37febfe87676faebe600899c339c1f9453e4"
-
-[[files]]
-file = "config/pipeorgans-client-1.toml.bak"
-hash = "d097195a20c1479091dd87d2c71f1b3bbe4a0fd5c4606171b37e52f18f2e56ba"
-
-[[files]]
-file = "config/pipeorgans-client-2.toml.bak"
-hash = "9093e82fe739dc0e52f013fc981930d360c8a93b02152264379f134eaade1e93"
 
 [[files]]
 file = "config/pipeorgans-client.toml"
@@ -2233,10 +1625,6 @@ file = "config/ponder-client.toml"
 hash = "f7892742494899f3d7169cbefd1969c7030f1555bfc277e0a0a8fc6b9160b053"
 
 [[files]]
-file = "config/powergrid-client-1.toml.bak"
-hash = "44e32eb7ffca8a97893c63379b4516cb6a9e9f1b1782b0302efb9fa54155a4ae"
-
-[[files]]
 file = "config/powergrid-client.toml"
 hash = "22fd5be0f190b1ac641557360d5ba104807726dcd4bb612744cc1c2fa94d2c12"
 
@@ -2245,36 +1633,8 @@ file = "config/powergrid-common.toml"
 hash = "83e87856ebe127cef716c77137b3ebc0178612438022fe12498750f94432555c"
 
 [[files]]
-file = "config/powergrid-server-1.toml.bak"
-hash = "a076cefd15f9bad68941fe4c344709fca4cb85ebdfc7326b32ff7a08f4f3cbd2"
-
-[[files]]
-file = "config/powergrid-server-2.toml.bak"
-hash = "9d58c62c1164f0e12a54f509139bf2ea40bc75a797a2b3a2ca67f542622f4cad"
-
-[[files]]
 file = "config/powergrid-server.toml"
 hash = "c92c67d54e65920a7fd266b88563fcd37b0d4511938c655a1710ddc25f418fdd"
-
-[[files]]
-file = "config/quark-common-1.toml.bak"
-hash = "fddfdacb6b4ed80a8cb066ee48835dd2c739afee7b4b8e4966ee99c58972596f"
-
-[[files]]
-file = "config/quark-common-2.toml.bak"
-hash = "0ce304fdd7c9ee1201592e980f1b72c9500f0d2c34457e16704b69e0da0d22f5"
-
-[[files]]
-file = "config/quark-common-3.toml.bak"
-hash = "5f162e98f85bc8650a13ed1628c5d38c3ac4049603b7cb2e50557c5e89e7fd2c"
-
-[[files]]
-file = "config/quark-common-4.toml.bak"
-hash = "bcff4b3729b58cdbc220a971c678df245ec19f4c3e6b997ac185b97032c4472a"
-
-[[files]]
-file = "config/quark-common-5.toml.bak"
-hash = "448fdd4fc2e1a897e0fce647ae28b75c3ec716101b9fe9b3cde90d154e71da77"
 
 [[files]]
 file = "config/quark-common.toml"
@@ -2313,10 +1673,6 @@ file = "config/ritchiesprojectilelib-server.toml"
 hash = "793c05c7f9975032f536f7b9702a4f892b8beb31e641af1f12ee9c96aed4d013"
 
 [[files]]
-file = "config/rollingtones-client-1.toml.bak"
-hash = "9072388f62f89b5f53fd8f39caaaed53f7f714deafc9a35d491a8e010b9edfe1"
-
-[[files]]
 file = "config/rollingtones-client.toml"
 hash = "5e0656b9d8942950428a3b91c51b51dde641b4600e449a29f6672c10f5542ebe"
 
@@ -2329,28 +1685,12 @@ file = "config/rubberworks-common.toml"
 hash = "0906198d47703a56956945f0aa112a3d6233d1b62e9196eb1234481814e7b55a"
 
 [[files]]
-file = "config/rubberworks-server-1.toml.bak"
-hash = "afd33439c1a5310470612749bc23274a2ade7cece27de369c525a1a1f7467ce5"
-
-[[files]]
 file = "config/rubberworks-server.toml"
 hash = "cb47ea20c747174cf1fdb47c4ca2fa401088055b344a984165f86b8933cdeb45"
 
 [[files]]
-file = "config/sable-client-1.toml.bak"
-hash = "0abc8a8f2ce730e440521d4d3d2cb45ec475e9d5a0e01e17e74cfbd63a0bd26b"
-
-[[files]]
 file = "config/sable-client.toml"
 hash = "c3d01c66d3b1de25d79cac53b9554865ce55d264dd60b99d4e16a4101738b118"
-
-[[files]]
-file = "config/sable-common-1.toml.bak"
-hash = "eb7884d0f2cc559b63600f96a9b429511b2db9590d41533380cadb7c41cf2f31"
-
-[[files]]
-file = "config/sable-common-2.toml.bak"
-hash = "5d10408ecdb80544b66bafb2c50a92c7aff961040d60e007c36258fb274b79cb"
 
 [[files]]
 file = "config/sable-common.toml"
@@ -2361,20 +1701,12 @@ file = "config/sable-server.toml"
 hash = "9c3e9012ea23ca1449fdfc7df7a8134d4f0f2eacc46f8f8c1ab9ccb2b4510783"
 
 [[files]]
-file = "config/sable_sa_compat-client-1.toml.bak"
-hash = "15f44a412e4ce21dd1ac15ee8d44895a6ece0d71b5589dff830596e14e40b9f9"
-
-[[files]]
 file = "config/sable_sa_compat-client.toml"
 hash = "a573f4f83354fc56a1bd67032a5cce28c40117e3d0a8a9908e9bd7fbc7db934f"
 
 [[files]]
 file = "config/sable_sa_compat-common.toml"
 hash = "405cbedec4112bf2ec4b790247dc5fd87ec16b71c834dbaee9fed2c02f6ce24e"
-
-[[files]]
-file = "config/sablejade-client-1.toml.bak"
-hash = "30611be78edf1167f0f07f0ec9b68e41f4a7a2cf75b606b6151e369f5ac5ec48"
 
 [[files]]
 file = "config/sablejade-client.toml"
@@ -2393,10 +1725,6 @@ file = "config/serverbrowser.conf"
 hash = "b748643468080769d8cdff78fe6590d60d56f46fcf8b7d78ec3f2a3189bdc54b"
 
 [[files]]
-file = "config/shtreimel-server-1.toml.bak"
-hash = "695cf2c3337cc97056059f8de7f4c40c4e0ceff8d4c79c3f4dd67d3410cc6dc8"
-
-[[files]]
 file = "config/shtreimel-server.toml"
 hash = "57803ba86d508adfe45190b629ff506bcf369880a6fbec3bca3a7341de977020"
 
@@ -2409,10 +1737,6 @@ file = "config/simple-rpc/server-entries.toml"
 hash = "c0f805a22438339d68aacf46339f6f9d47cd9737ab0a6e4c8af3b772f7028849"
 
 [[files]]
-file = "config/simple-rpc/simple-rpc.bak"
-hash = "1d412f1f5280222e215e6c80a11c03a35627a06efd832f94134cf18b87427a0d"
-
-[[files]]
 file = "config/simple-rpc/simple-rpc.legacy"
 hash = "4c154b66338b57f90230ee536b4377d70583dc89e42fde7ea383cd6bf2cb479d"
 
@@ -2421,16 +1745,8 @@ file = "config/simple-rpc/simple-rpc.toml"
 hash = "c468cb321ea7fc8bad37b0a60498244e2fc76b847e1ba7854ea93bb93bd3c4f3"
 
 [[files]]
-file = "config/simulated-client-1.toml.bak"
-hash = "ae2634e6d32c7fb2e3cfe195f0d5c3a4bd2a1e073890d0abcc982065b41e8219"
-
-[[files]]
 file = "config/simulated-client.toml"
 hash = "aaeeaedb8179a8e2404a468c0b62fee76dd5becb6c87d870f206733e20009991"
-
-[[files]]
-file = "config/simulated-server-1.toml.bak"
-hash = "43f69b72502cfeb43e4b8584a1a8955120fcd25b31217ce199525127fd76e587"
 
 [[files]]
 file = "config/simulated-server.toml"
@@ -2509,48 +1825,8 @@ file = "config/submarine_hull.json"
 hash = "cc384642279e95b1d40ceaa62427ae198f904b99d30cc9f634bf6f3a8543703a"
 
 [[files]]
-file = "config/supplementaries-client-1.toml.bak"
-hash = "56120643c3826fe4cb18a74859c030123c8da9d5faa899d13fa9bd6203e75e85"
-
-[[files]]
-file = "config/supplementaries-client-2.toml.bak"
-hash = "7a285da6e39bd17d19ae14c4c0535c357668fef24ebefa90f3335b86ce1b8751"
-
-[[files]]
-file = "config/supplementaries-client-3.toml.bak"
-hash = "56120643c3826fe4cb18a74859c030123c8da9d5faa899d13fa9bd6203e75e85"
-
-[[files]]
-file = "config/supplementaries-client-4.toml.bak"
-hash = "fa6501a5e1eeb793371d3b2a5f1957b695cd084377b9310f57ecffb63fbbfbbc"
-
-[[files]]
-file = "config/supplementaries-client-5.toml.bak"
-hash = "7d549b4e2d0d0528c61c6eb35278134d9db0a6904da801338ac59fad4de254c5"
-
-[[files]]
 file = "config/supplementaries-client.toml"
 hash = "7a285da6e39bd17d19ae14c4c0535c357668fef24ebefa90f3335b86ce1b8751"
-
-[[files]]
-file = "config/supplementaries-common-1.toml.bak"
-hash = "78842689eb8b0588fd9f6ee8cad48b5e713d52a3a74d84037e01488c57950e19"
-
-[[files]]
-file = "config/supplementaries-common-2.toml.bak"
-hash = "bb82101f9c5733f4e300cba4a6d135376ccd861a3a98b7378e387a494a7be440"
-
-[[files]]
-file = "config/supplementaries-common-3.toml.bak"
-hash = "e606aa4c022b05f837e4ae19a078dd2ea9ecf2ddcbf19fd286d54e355891e4ca"
-
-[[files]]
-file = "config/supplementaries-common-4.toml.bak"
-hash = "f14ec034dc49ddd8366cb12364cc5917b180ce5052df1b0e8e6d909cc5482ce4"
-
-[[files]]
-file = "config/supplementaries-common-5.toml.bak"
-hash = "9e2dacd04a98720a3afdf34242d04bcb952864f10c26072b4ce18c6e80d20208"
 
 [[files]]
 file = "config/supplementaries-common.toml"
@@ -2563,10 +1839,6 @@ hash = "3fe5673d73ad11ec9807298ea2e3d2458fe81b0ace9ca99073ac7545da97bbd6"
 [[files]]
 file = "config/terrablender.toml"
 hash = "cff6a9a0d415b19b9852844c0ad5bb2b1cfdb9fce12e729e7228a6521fc95927"
-
-[[files]]
-file = "config/tfmg-common-1.toml.bak"
-hash = "cdd0a24a7246bac6eb061deb70f5fff574f96cf1e69bced7f90aea3d83c26338"
 
 [[files]]
 file = "config/tfmg-common.toml"
@@ -2623,10 +1895,6 @@ hash = "543e09f71cda1d97d238ac4150e43e50868cf781027c88d68fc714f261d88982"
 [[files]]
 file = "config/watut-server.toml"
 hash = "77c32650cc543180e5d03cf079956b631da769ef0c845cc75f34d95718be91f3"
-
-[[files]]
-file = "config/waystones-common-1.toml.bak"
-hash = "7055fc999b712763795bc92f5f6fdf098c9b691484bf22f7dd61ea2ab0bc1bb5"
 
 [[files]]
 file = "config/waystones-common.toml"
@@ -3725,6 +2993,10 @@ file = "ponders_watched_azimuth.json"
 hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
 
 [[files]]
+file = "pulisci-e-aggiorna.ps1"
+hash = "3c0db9353c2026730d1dc6db802876adbde307f5612fa2840def7b2d6ae2b598"
+
+[[files]]
 file = "resourcepacks/AOC Resources.zip"
 hash = "d6b0c8785486c65a92fd75e71eefbc362703871f4568e1a13609bdd5fc6d7928"
 
@@ -3903,150 +3175,6 @@ hash = "c5c864c7865e5161e6dcd806f18b430fe94be5c9611a3f96644eb475f1454206"
 [[files]]
 file = "shaderpacks/Mellow v3.5.zip"
 hash = "b46c5460cae9afe4d5b68bf6ac398661c01278d1c50b99070931f1477ecf8899"
-
-[[files]]
-file = "shaderpacks/_0EUPHORIA_PATCHES_ERROR_LOGS.txt"
-hash = "dd1aee01b140381623b68a2e1371eb4b25f792d618bf1200e11565b66a6d1b55"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/composite.fsh"
-hash = "2da8190188f4193ba721ca47a5345672966daf0d096bb31e9893eac9daa239ae"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/composite.vsh"
-hash = "7f4af2a622043316c8aa81c652eeec59372c8072757ab6c464017cc7a1a49f1d"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/dh_terrain.fsh"
-hash = "c0b208a9b26ba260bddf342d7b7ce701ae40dea7ea4b50d55c36adb2f1b92e8d"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/dh_terrain.vsh"
-hash = "a4fb2668955259ddcde2e0bade3df9f1976e193c29fb0f4c215de50e3ddf6890"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/dh_water.fsh"
-hash = "ef465a5e94c8579d6562948d9f5d08574fe6ac5bfe5be5d663f76dbf4d0408c2"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/dh_water.vsh"
-hash = "424b1acc09ac1650160c64215e233a584bcba015a6e58655219cb231e5422884"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/errorTexts.glsl"
-hash = "ce286ff9e46ed8fb77355af7cc5bb125fed95b7f9dcb784a9d702a735dc7e601"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/euphoria_patches.png"
-hash = "fa04983ccb11769c0314187cd97a48109f0b0cbb686d5a095a9723629c8d2e50"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/euphoria_patches.png.mcmeta"
-hash = "3de8318bf3af133476ebbf215eb8b340113acb2576f397ae4e27175b05a10e57"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_armor_glint.fsh"
-hash = "2694c9c2b1da8288b4f0cd5206df45614053f67e4392c3f0488cebe5dc0925b0"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_armor_glint.vsh"
-hash = "7e8a7bb87c5b040c68da0fc762326d931b54f4e65233e845a97e32e25786260a"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_basic.fsh"
-hash = "87cca40c4e72d67e31c9062e08fa6c77ad38bfdc6e5079fe29a1476e73480918"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_basic.vsh"
-hash = "d7de3711d75a1f40691175ee8d85eed5247caef82a80b2999e23dbf9ad530fa5"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_beaconbeam.fsh"
-hash = "29f802600e1f40dadb7c13946caf267a3a37189bf290ff7e0379bf4d1105aeb1"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_beaconbeam.vsh"
-hash = "ed0bb03acf0de0a23b844683b7fedcc370d473c312ad3d9221c2c16229bb5dd7"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_clouds.fsh"
-hash = "29f802600e1f40dadb7c13946caf267a3a37189bf290ff7e0379bf4d1105aeb1"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_clouds.vsh"
-hash = "ed0bb03acf0de0a23b844683b7fedcc370d473c312ad3d9221c2c16229bb5dd7"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_entities.fsh"
-hash = "6c15918da2ad852272bf472e992b31dd62ba40553c857ff66193b2c4ae6d4ae4"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_entities.vsh"
-hash = "3f3257028da8770ca4341e682137a00f62017fd4b7fbef81e8c2da6bf274d45e"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_hand.fsh"
-hash = "6c15918da2ad852272bf472e992b31dd62ba40553c857ff66193b2c4ae6d4ae4"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_hand.vsh"
-hash = "3f3257028da8770ca4341e682137a00f62017fd4b7fbef81e8c2da6bf274d45e"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_skybasic.fsh"
-hash = "058575e347358f93ebda94d5ff9e03050af03c48189aea65e98a3da53979a496"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_skybasic.vsh"
-hash = "9a1312cccbbb23e722725f5a7ee9ad2247dbcae1b62b5c76d14f474a99798d12"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_skytextured.fsh"
-hash = "29f802600e1f40dadb7c13946caf267a3a37189bf290ff7e0379bf4d1105aeb1"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_skytextured.vsh"
-hash = "ed0bb03acf0de0a23b844683b7fedcc370d473c312ad3d9221c2c16229bb5dd7"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_terrain.fsh"
-hash = "6c15918da2ad852272bf472e992b31dd62ba40553c857ff66193b2c4ae6d4ae4"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_terrain.vsh"
-hash = "bee7b5644b0e8fc3217b1e8df75fa6a5382133b0458a4003d4d974a98e20f882"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_textured.fsh"
-hash = "6c15918da2ad852272bf472e992b31dd62ba40553c857ff66193b2c4ae6d4ae4"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_textured.vsh"
-hash = "3f3257028da8770ca4341e682137a00f62017fd4b7fbef81e8c2da6bf274d45e"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_weather.fsh"
-hash = "29f802600e1f40dadb7c13946caf267a3a37189bf290ff7e0379bf4d1105aeb1"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_weather.vsh"
-hash = "ed0bb03acf0de0a23b844683b7fedcc370d473c312ad3d9221c2c16229bb5dd7"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/pack.json"
-hash = "bfbd2be854be2baae6206431d91aa8d1d9eae2cfb5d31909339f032c38ba3b06"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/shaders.properties"
-hash = "cf6e17a0b73cc8e35793ba37e34d82d24506903847edddf9536fbe821fc9bda7"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/textRenderer.glsl"
-hash = "678e647de413d635b7486b3588850c82468bd91f3be5b11cfe4767d1163a7220"
-
-[[files]]
-file = "shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/warning.png"
-hash = "cfe6e53edbb804e87fd83d9b34a554de2b47c59ecfdc28cf4a13d923c6deeddf"
 
 [[files]]
 file = "shaderpacks/rethinking-voxels_r0.1-beta9 + Clrwl_1.0.5.zip"
