@@ -1,0 +1,21 @@
+filename = 'Quark-4.1-489.jar'
+name = 'Quark'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Quark-4.1-489.jar'
+
+[download]
+hash = 'c23224423393312f5feaa25e8cd869fbb44b2f77'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9804438
+project-id = 243121
+
+[[x-prismlauncher-dependencies]]
+addonId = '968868'
+type = 'REQUIRED'

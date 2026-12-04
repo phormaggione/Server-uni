@@ -1,0 +1,198 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "coasters"
+	group: "408D0BD6C358F867"
+	icon: {
+		components: {
+			"ftbquests:icon": "simulatedcoasters:item/coaster_track"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "2818AAB4F063962D"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "simulatedcoasters:item/tape_measure"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "693B5CA38F0B56AF"
+			tasks: [{
+				id: "279D4DF8A8BB04E4"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["693B5CA38F0B56AF"]
+			id: "4C203CAA90AC083D"
+			tasks: [
+				{
+					count: 10L
+					id: "0EA641D6AF14629C"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "4D02DC2A5CF4D7BD"
+					item: { count: 1, id: "create:andesite_alloy" }
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "5B564D93640E38E9"
+					item: { count: 1, id: "minecraft:dried_kelp" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4C203CAA90AC083D"]
+			id: "77BF8E4AD3AD8668"
+			tasks: [{
+				id: "541F84FE2C229932"
+				item: { count: 1, id: "simulatedcoasters:rivet" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4C203CAA90AC083D"]
+			id: "32720D28A0765CEA"
+			tasks: [{
+				count: 5L
+				id: "4ABC3B9B11ADB6F8"
+				item: { count: 1, id: "create:industrial_iron_block" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4C203CAA90AC083D"]
+			id: "7B48E2E0A4CAEB94"
+			tasks: [{
+				id: "0A2F0F166A9CA270"
+				item: { count: 1, id: "create:metal_girder" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"7B48E2E0A4CAEB94"
+				"32720D28A0765CEA"
+			]
+			id: "59E768D96DCC183F"
+			tasks: [{
+				id: "1151C4B2C7D1B9A7"
+				item: { count: 1, id: "simulatedcoasters:coaster_anchorpoint" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"7B48E2E0A4CAEB94"
+				"32720D28A0765CEA"
+			]
+			id: "16E23CF365210B55"
+			tasks: [{
+				id: "60484E306315303C"
+				item: { count: 1, id: "simulatedcoasters:coaster_track" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["32720D28A0765CEA"]
+			id: "4635CD3311E9C82A"
+			tasks: [{
+				id: "729252E7D359B95A"
+				item: { count: 1, id: "simulatedcoasters:coaster_cart" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0C7866067F4BA266"]
+			id: "4329BB2ED11EB39F"
+			tasks: [{
+				id: "2F50447780A75CE1"
+				item: { count: 1, id: "coastersengineered:coaster_casing" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4329BB2ED11EB39F"]
+			id: "6C309022542D06E9"
+			tasks: [{
+				id: "5F27FE241E6E6B88"
+				item: { count: 1, id: "coastersengineered:coaster_observer" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4329BB2ED11EB39F"]
+			id: "78B909A97027B950"
+			tasks: [{
+				id: "693BE8ED102658C1"
+				item: { count: 1, id: "coastersengineered:linear_motor_controller" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["32720D28A0765CEA"]
+			id: "0C7866067F4BA266"
+			tasks: [{
+				id: "028D03D62B5BB231"
+				item: { count: 1, id: "create:copper_sheet" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["0C7866067F4BA266"]
+			id: "34FD9A75BDAE5FA6"
+			tasks: [{
+				id: "12B720B98602C2D4"
+				item: { count: 1, id: "coastersengineered:linear_motor" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["693B5CA38F0B56AF"]
+			id: "4DC0F1B9420F34E7"
+			tasks: [{
+				id: "5F7AB8B109CD791E"
+				item: { count: 1, id: "simulatedcoasters:red_balloon" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+	]
+}

@@ -1,0 +1,13 @@
+name = "Server Uni"
+author = "phormaggione"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "5c42d3cc8954f56f44706ef80b086024d16cea9fc55e8f3d4189bc9c8b72586d"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.267"

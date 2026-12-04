@@ -1,0 +1,18 @@
+filename = 'drivebywire-0.3.0.jar'
+name = 'Drive-By-Wire With Sable'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'drivebywire-0.3.0.jar'
+
+[download]
+hash = '217cb078513ba01d542d3665ed7271af1f270ecb'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8247104
+project-id = 1520378

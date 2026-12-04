@@ -1,0 +1,18 @@
+filename = 'create_submarine-3.4.8.jar'
+name = 'Create  Deep Seas [BETA]'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'create_submarine-3.4.8.jar'
+
+[download]
+hash = '5c1ae9efd408e8be0d373b36e37a0416ba4b2a19'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9601142
+project-id = 1533137

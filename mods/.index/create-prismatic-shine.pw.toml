@@ -1,0 +1,18 @@
+filename = 'createprism-1.2.4.jar'
+name = 'Create: Prismatic Shine'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Create Prismatic Shine 1.2.4 Neoforge 1.21.1'
+
+[download]
+hash = '1aed1bfce9adb7166c9267cc3e946314e57a92a2'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9071506
+project-id = 1355767

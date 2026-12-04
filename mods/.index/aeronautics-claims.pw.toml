@@ -1,0 +1,33 @@
+filename = 'aeroclaims-0.9.5.jar'
+name = 'Create Aeronautics: Claims '
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'aeroclaims-0.9.5.jar'
+
+[download]
+hash = '2c7fc26273d7648e15d264e9c9f005c538868a37'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9221909
+project-id = 1514529
+
+[[x-prismlauncher-dependencies]]
+addonId = '636608'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '314906'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '676721'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '404468'
+type = 'OPTIONAL'

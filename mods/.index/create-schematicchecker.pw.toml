@@ -1,0 +1,29 @@
+filename = 'createschematicchecker-3.30.63-6.0-neoforge-1.21.1.jar'
+name = 'Create: Schematic Checker'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'CSC_v3.30.63_for_Create_v6.0_neoforge'
+
+[download]
+hash = '8e955d940e07910c1ab44b98c1095ea3fecd5ff2'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9765447
+project-id = 1357430
+
+[[x-prismlauncher-dependencies]]
+addonId = '328085'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '509575'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'

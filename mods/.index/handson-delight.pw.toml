@@ -1,0 +1,37 @@
+filename = 'handson_delight-neoforge-1.21.1-1.8.0.jar'
+name = 'Hands-On Delight'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.8.0+1.21.1-neoforge'
+
+[download]
+hash = '94408e7694f5abb7ba43bfc73ce367ff128e4af3bc0da8bacaa8655116b9680d0ab269c6fd043360c17670aba94eec22cdd53c922f0515b47c0d37787dbd509d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/akw8BJFr/versions/afaHvoyQ/handson_delight-neoforge-1.21.1-1.8.0.jar'
+
+[update.modrinth]
+mod-id = 'akw8BJFr'
+version = 'afaHvoyQ'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'fRiHVvU7'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u6dRKJwZ'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'pyljrXOa'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nfn13YXA'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'R2OftAxM'
+type = 'REQUIRED'
