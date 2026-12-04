@@ -679,6 +679,7 @@ hash = "35a9853d167a32e93bbb829c1054454b065bf985c7148bb85e61ea065c8b42f7"
 [[files]]
 file = "config/drippyloadingscreen/options.txt"
 hash = "8d0edcad69219e217683bde3437b11318db348c7cce676c7c67de99b58f0ccd5"
+preserve = true
 
 [[files]]
 file = "config/drivebywire-common.toml"
@@ -2986,7 +2987,7 @@ hash = "b5c30321b46cfaa521645a04aff89d2804d8167a25bb23ad4b1ae8da73093a2f"
 
 [[files]]
 file = "options.txt"
-hash = "7152e0f41ce0ac671c5738225290864b09ed75020a8e58eb7bc12dfc21b6e2d9"
+hash = "34a5c61f47a96c8e24b667b45ce0b3fdc6b103cc7b72a6564a6afa15cc8693f8"
 
 [[files]]
 file = "ponders_watched_azimuth.json"
