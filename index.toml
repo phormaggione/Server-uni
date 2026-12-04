@@ -771,7 +771,7 @@ hash = "b54d6b16720647fa248a480897a51b0c307d9c9d47a75f36960d4ce4900a55d1"
 
 [[files]]
 file = "config/fancymenu/assets/icon16x16.png"
-hash = "80dd581b3216ba3030ce2e7c7f3abe1a328d961d25e437e0eefe6044286e62ff"
+hash = "8e45d6441224079260435502a7c0e219c937c5eb6416be0e8c2e684b96c9cf7e"
 
 [[files]]
 file = "config/fancymenu/assets/icon32x32.icns"
@@ -779,7 +779,7 @@ hash = "37d1d82d8b8f925445158fea82120793404b0b11cd048bd59015aa6faa5e2578"
 
 [[files]]
 file = "config/fancymenu/assets/icon32x32.png"
-hash = "0e6b8c9e06a4d88374153dcffe37ee228d39685822f90fcb732e4c0636fb2cc1"
+hash = "0d31d8bcb8af3a645fb195948018bb8a85e4dd5a5991d9b5c6c276c3e0118c09"
 
 [[files]]
 file = "config/fancymenu/assets/m.png"
