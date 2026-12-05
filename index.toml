@@ -2594,7 +2594,7 @@ file = "mods/dynamiclights-v1.9.3-mc1.17-26.2.9-mod.jar"
 hash = "055b07436bc0c4f175345657e09e5375a529520aa1f9d06af557b413d7815fc6"
 
 [[files]]
-file = "mods/e4mc-neoforge-6.2.3.jar.disabled"
+file = "mods/e4mc-neoforge-6.2.3.jar"
 hash = "6000692f216faa67f8a6be26fad6dffd54f1c229ee290f355cd42792c4cdbd57"
 
 [[files]]
